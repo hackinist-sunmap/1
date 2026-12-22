@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>국내 건설사 신사업 추진 현황 주간 뉴스레터 | 2026.12.14~12.21</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter & Noto Sans KR -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '"Noto Sans KR"', 'sans-serif'],
+          },
+          colors: {
+            editorial: {
+              paper: '#F7F6F2',
+              navy: '#0F172A',
+              slate: '#334155',
+              accent: '#1D4ED8',
+              gold: '#B45309',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* 인쇄 및 PDF 저장 시 깔끔한 뉴스레터 레이아웃 유지 */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .print-break-avoid {
+        break-inside: avoid;
+      }
+    }
+
+    /* 미세한 스크롤바 스타일링 */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.45);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+
+<body class="bg-editorial-paper dark:bg-slate-950 text-slate-800 dark:text-slate-100 font-sans antialiased selection:bg-blue-200 dark:selection:bg-blue-900 overflow-x-hidden transition-colors duration-200">
+  <!-- 상단 유틸리티 바 (인쇄 제외) -->
+  <div class="no-print sticky top-0 z-40 backdrop-blur-md bg-white/85 dark:bg-slate-900/85 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300">
+        <span class="inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span class="font-bold text-slate-900 dark:text-white">전략기획팀 Weekly Brief</span>
+        <span class="hidden sm:inline text-slate-400">|</span>
+        <span class="hidden sm:inline text-slate-500 dark:text-slate-400">매주 월요일 08:00 발행</span>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <!-- 관심 안건(북마크) 버튼 -->
+        <button
+          id="bookmarkDrawerBtn"
+          type="button"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 dark:hover:bg-amber-900/60 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800 transition"
+        >
+          <span>★</span>
+          <span class="hidden sm:inline">전략회의 안건</span>
+          <span id="bookmarkCountBadge" class="inline-flex items-center justify-center min-w-[1.25rem] h-5 px-1 rounded-full bg-amber-600 text-white text-[11px] font-bold">0</span>
+        </button>
+
+        <!-- 뉴스레터 복사 버튼 -->
+        <button
+          id="copyNewsletterBtn"
+          type="button"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition"
+          title="이메일·메신저 공유용 마크다운 텍스트 복사"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span class="hidden sm:inline">브리핑 복사</span>
+        </button>
+
+        <!-- 인쇄 / PDF 버튼 -->
+        <button
+          id="printBtn"
+          type="button"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 hover:bg-slate-800 dark:bg-blue-600 dark:hover:bg-blue-500 text-white transition"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span class="hidden sm:inline">인쇄 / PDF</span>
+        </button>
+
+        <!-- 다크모드 토글 -->
+        <button
+          id="themeToggleBtn"
+          type="button"
+          class="p-2 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-amber-300 transition"
+          aria-label="테마 전환"
+          title="라이트/다크 모드 전환"
+        >
+          <svg id="sunIcon" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg id="moonIcon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 메인 뉴스레터 컨테이너 -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
+
+    <!-- 1. 뉴스레터 마스트헤드 (Header Banner) -->
+    <header class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-900 via-slate-900 to-blue-950 text-white shadow-xl border border-slate-800">
+      <!-- 장식용 배경 패턴 -->
+      <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#60a5fa 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+      <div class="relative p-6 sm:p-10">
+        <!-- 발행 정보 라인 -->
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-5 border-b border-white/15 text-xs tracking-wider uppercase text-blue-200/90">
+          <div class="flex items-center gap-2.5">
+            <span class="px-2.5 py-1 rounded-full bg-blue-500/20 border border-blue-400/30 font-bold text-blue-200">
+              VOL. 2026 - W51
+            </span>
+            <span>한국 건설사 전략기획팀 시니어 애널리스트 브리핑</span>
+          </div>
+          <div class="font-semibold text-white/90">
+            분석 기간: 2026.12.14 (월) ~ 2026.12.21 (월)
+          </div>
+        </div>
+
+        <!-- 메인 타이틀 -->
+        <div class="mt-6 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="space-y-3 max-w-3xl">
+            <p class="text-xs sm:text-sm font-semibold text-amber-300 tracking-wide">
+              K-CONSTRUCTION NEW BUSINESS INTELLIGENCE
+            </p>
+            <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight text-white">
+              국내 건설사 신사업 추진 현황 주간 리포트
+            </h1>
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+              국내 주요 10대 건설사 및 중견 건설사의 최근 7일간 신사업 진출, M&amp;A, 지분 투자, MOU 체결 및 신기술 동향을 검증·선별하여 전략적 시사점과 함께 정리했습니다.
+            </p>
+          </div>
+
+          <!-- 분석 규칙 요약 뱃지 -->
+          <div class="shrink-0 bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-4 text-xs space-y-1.5 max-w-xs w-full lg:w-auto">
+            <div class="font-bold text-white flex items-center gap-1.5">
+              <span class="text-emerald-400">✓</span> 엄격한 선별 기준 적용
+            </div>
+            <p class="text-slate-300 leading-relaxed">
+              단순 주가·인사·CSR·전통 분양/수주 및 중복 보도를 제외하고 실제 <strong class="text-white">신사업·투자·MOU·M&amp;A</strong> 기사만 반영
+            </p>
+          </div>
+        </div>
+
+        <!-- KPI 메트릭 바 -->
+        <div class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div class="rounded-xl bg-white/5 border border-white/10 p-4">
+            <div class="text-xs text-slate-400">10대 건설사 이슈 발생</div>
+            <div class="mt-1 flex items-baseline gap-2">
+              <span class="text-2xl sm:text-3xl font-extrabold text-white">6</span>
+              <span class="text-xs font-semibold text-emerald-400">/ 10개사 (60%)</span>
+            </div>
+            <div class="mt-1 text-[11px] text-slate-400">기타 건설사 특이사항 +2개사</div>
+          </div>
+
+          <div class="rounded-xl bg-white/5 border border-white/10 p-4">
+            <div class="text-xs text-slate-400">금주 최다 추진 분야</div>
+            <div class="mt-1 text-lg sm:text-xl font-extrabold text-amber-300 truncate">
+              에너지 · AI 인프라
+            </div>
+            <div class="mt-1 text-[11px] text-slate-400">SMR 2건 · AI DC 2건 · 신재생 2건</div>
+          </div>
+
+          <div class="rounded-xl bg-white/5 border border-white/10 p-4">
+            <div class="text-xs text-slate-400">주목할 신규 MOU / 투자</div>
+            <div class="mt-1 flex items-baseline gap-2">
+              <span class="text-2xl sm:text-3xl font-extrabold text-blue-300">4</span>
+              <span class="text-xs font-semibold text-blue-200">건 체결·결정</span>
+            </div>
+            <div class="mt-1 text-[11px] text-slate-400">현대·GS·대우·동부 컨소시엄</div>
+          </div>
+
+          <div class="rounded-xl bg-white/5 border border-white/10 p-4">
+            <div class="text-xs text-slate-400">전략 리밸런싱 시그널</div>
+            <div class="mt-1 text-lg sm:text-xl font-extrabold text-rose-300 truncate">
+              SK TES 매각 시동
+            </div>
+            <div class="mt-1 text-[11px] text-slate-400">환경 정리 → 반도체·AI 집중</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. 이번 주 핵심 요약 (3줄 브리핑) -->
+    <section class="print-break-avoid rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+      <div class="px-6 py-4 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-blue-600 text-white text-sm font-bold">📌</span>
+          <h2 class="text-lg font-extrabold text-slate-900 dark:text-white">이번 주 핵심 요약 (Executive 3-Line Brief)</h2>
+        </div>
+        <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300">
+          3대 핵심 트렌드
+        </span>
+      </div>
+
+      <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- 요약 1 -->
+        <article class="relative rounded-xl p-5 bg-blue-50/70 dark:bg-blue-950/30 border border-blue-100 dark:border-blue-900/50 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-2.5">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-blue-600 text-white text-xs font-bold">1</span>
+              <h3 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">AI 데이터센터·차세대 원전(SMR) 가속화</h3>
+            </div>
+            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              현대건설이 현대차그룹 새만금 AI 데이터센터 SPC에 <strong>555억 원</strong>을 출자하고, 삼성물산(영국)·DL이앤씨(미국)의 해외 SMR 협력 프로젝트가 구체화되며 전력·AI 인프라 중심의 신사업 경쟁이 치열해지고 있습니다.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-blue-200/60 dark:border-blue-800/40 flex flex-wrap gap-1.5">
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-white dark:bg-slate-800 text-blue-700 dark:text-blue-300">현대건설</span>
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-white dark:bg-slate-800 text-blue-700 dark:text-blue-300">삼성물산</span>
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-white dark:bg-slate-800 text-blue-700 dark:text-blue-300">DL이앤씨</span>
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-white dark:bg-slate-800 text-blue-700 dark:text-blue-300">한화 건설부문</span>
+          </div>
+        </article>
+
+        <!-- 요약 2 -->
+        <article class="relative rounded-xl p-5 bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-2.5">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold">2</span>
+              <h3 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">친환경 에너지 및 스마트 주거 물류 MOU 확대</h3>
+            </div>
+            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              대우건설(보령시 수소·신재생)과 동부건설 컨소시엄(군산항 <strong>1,200억 원</strong> 해상풍력 전용항만)이 지자체와 에너지 인프라 협약을 체결했으며, GS건설은 한진과 공동주택 로봇 배송 MOU로 주거 서비스 차별화에 나섰습니다.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-emerald-200/60 dark:border-emerald-800/40 flex flex-wrap gap-1.5">
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-300">대우건설</span>
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-300">GS건설</span>
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-300">동부건설 컨소시엄</span>
+          </div>
+        </article>
+
+        <!-- 요약 3 -->
+        <article class="relative rounded-xl p-5 bg-amber-50/70 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-2.5">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-amber-600 text-white text-xs font-bold">3</span>
+              <h3 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">기존 신사업 리밸런싱 본격화</h3>
+            </div>
+            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              SK에코플랜트가 환경 자회사 <strong>SK TES</strong> 매각 절차에 착수하며, 단순 외형 확장 단계를 지나 반도체·AI 등 고수익 핵심 신사업 중심으로 포트폴리오를 재편하는 흐름이 뚜렷해졌습니다.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-amber-200/60 dark:border-amber-800/40 flex flex-wrap gap-1.5">
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-white dark:bg-slate-800 text-amber-700 dark:text-amber-300">SK에코플랜트</span>
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-white dark:bg-slate-800 text-amber-700 dark:text-amber-300">자본 재배분</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. HTML5 Canvas 기반 데이터 시각화 섹션 -->
+    <section class="print-break-avoid grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <!-- 왼쪽 Canvas: 추진 분야별 분포 도넛 차트 -->
+      <div class="lg:col-span-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm p-6 flex flex-col">
+        <div class="flex items-center justify-between mb-1">
+          <h2 class="text-base font-extrabold text-slate-900 dark:text-white">신사업 추진 분야별 분포</h2>
+          <span class="text-[11px] font-medium text-slate-400">Canvas Interactive</span>
+        </div>
+        <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">
+          차트 영역에 마우스를 올리거나 클릭하면 해당 분야 기업만 필터링됩니다.
+        </p>
+
+        <div class="relative w-full h-56 sm:h-60 flex items-center justify-center">
+          <canvas id="sectorDonutCanvas" class="w-full h-full cursor-pointer"></canvas>
+          <!-- 커스텀 툴팁 -->
+          <div id="donutTooltip" class="pointer-events-none hidden absolute z-20 px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-medium shadow-lg whitespace-nowrap"></div>
+        </div>
+
+        <!-- 범례 -->
+        <div id="donutLegend" class="mt-4 grid grid-cols-2 gap-2 text-xs"></div>
+      </div>
+
+      <!-- 오른쪽 Canvas: 추진 방식별 분포 & 10대 건설사 레이더 현황 -->
+      <div class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm p-6 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <h2 class="text-base font-extrabold text-slate-900 dark:text-white">추진 유형별 동향 (금주 총 8건)</h2>
+            <span class="text-[11px] font-medium text-slate-400">10대 건설사 6건 + 기타 2건</span>
+          </div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">
+            MOU 체결 및 지분 출자 등 실질적 사업 실행 단계가 주류를 이루고 있습니다.
+          </p>
+
+          <div class="relative w-full h-48 sm:h-52">
+            <canvas id="typeBarCanvas" class="w-full h-full"></canvas>
+          </div>
+        </div>
+
+        <!-- 10대 건설사 퀵 점프 매트릭스 -->
+        <div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-xs font-bold text-slate-700 dark:text-slate-300">10대 건설사 모니터링 현황 (클릭하여 바로 이동)</span>
+            <div class="flex items-center gap-3 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>이슈 있음 (6)</span>
+              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>특이사항 없음 (4)</span>
+            </div>
+          </div>
+          <div id="quickJumpGrid" class="grid grid-cols-2 sm:grid-cols-5 gap-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 필터 및 검색 컨트롤 바 (인쇄 제외) -->
+    <section class="no-print rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm p-4 sm:p-5 space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <!-- 검색창 -->
+        <div class="relative flex-1 max-w-md">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="기업명, 키워드(SMR, 데이터센터, MOU, 로봇 등) 검색..."
+            class="w-full pl-10 pr-4 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500 text-slate-800 dark:text-slate-100 placeholder-slate-400"
+          />
+        </div>
+
+        <!-- 우측 토글 컨트롤 -->
+        <div class="flex flex-wrap items-center gap-3">
+          <!-- 특이사항 있는 기업만 보기 스위치 -->
+          <label class="inline-flex items-center gap-2 cursor-pointer select-none text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-300">
+            <input id="activeOnlyToggle" type="checkbox" class="sr-only peer" />
+            <div class="w-9 h-5 bg-slate-200 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all relative peer-checked:bg-blue-600"></div>
+            <span>이슈 발생 기업만 보기</span>
+          </label>
+
+          <!-- 뷰 모드 전환 -->
+          <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-semibold">
+            <button id="cardViewBtn" type="button" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm transition">
+              뉴스레터형
+            </button>
+            <button id="tableViewBtn" type="button" class="px-3 py-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition">
+              요약표형
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 카테고리 필터 칩 -->
+      <div id="categoryFilterBar" class="flex flex-wrap items-center gap-2 pt-1"></div>
+    </section>
+
+    <!-- 5. 10대 건설사 신사업 추진 현황 -->
+    <section class="space-y-4">
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b-2 border-slate-900 dark:border-slate-700 pb-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">Section 01 · Mandatory Coverage</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">
+            🏢 10대 건설사 신사업 추진 현황
+          </h2>
+        </div>
+        <span id="top10CountLabel" class="text-xs font-semibold text-slate-500 dark:text-slate-400">
+          총 10개사 표시 중
+        </span>
+      </div>
+
+      <!-- 카드형 / 테이블형 렌더링 컨테이너 -->
+      <div id="top10Container"></div>
+    </section>
+
+    <!-- 6. 기타 국내 건설사 특이사항 -->
+    <section class="space-y-4 pt-4">
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b-2 border-emerald-700 dark:border-emerald-600 pb-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Section 02 · Industry Watch</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">
+            🏗️ 기타 국내 건설사 특이사항
+          </h2>
+        </div>
+        <span id="othersCountLabel" class="text-xs font-semibold text-slate-500 dark:text-slate-400">
+          총 2개사 표시 중
+        </span>
+      </div>
+
+      <div id="othersContainer"></div>
+    </section>
+
+    <!-- 7. 뉴스레터 푸터 (분석 기준 안내) -->
+    <footer class="print-break-avoid rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 text-xs text-slate-500 dark:text-slate-400 space-y-3">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
+        <div class="font-bold text-slate-800 dark:text-slate-200 text-sm">
+          국내 건설사 신사업 추진 현황 주간 리포트 · 전략기획팀
+        </div>
+        <div>자동화 에이전트 발행 주기: 매주 월요일 08:00 (KST)</div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 leading-relaxed">
+        <div>
+          <strong class="text-slate-700 dark:text-slate-300 block mb-1">1. 제외 기준</strong>
+          단순 주가 변동, 인사 발령, 사회공헌(CSR), 단순 실적 발표, 기존 전통 주택·도시정비 수주 및 중복 보도는 분석에서 제외했습니다.
+        </div>
+        <div>
+          <strong class="text-slate-700 dark:text-slate-300 block mb-1">2. 선별 대상</strong>
+          신사업 진출, M&amp;A, 지분 투자, 업무협약(MOU) 체결, 신제품·신서비스 출시 및 기존 전략 투자의 중대 진전 사항만 수록했습니다.
+        </div>
+        <div>
+          <strong class="text-slate-700 dark:text-slate-300 block mb-1">3. 팩트 검증 원칙</strong>
+          원문 기사에 확인된 사실과 수치만 기재했으며, 미확인 사항이나 추측성 해석은 배제했습니다.
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- 전략회의 안건(북마크) 슬라이드 드로어 모달 -->
+  <div id="bookmarkModal" class="no-print hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex justify-end">
+    <div class="w-full max-w-md bg-white dark:bg-slate-900 h-full shadow-2xl flex flex-col border-l border-slate-200 dark:border-slate-800">
+      <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5">
+            <span class="text-amber-500">★</span> 전략회의 관심 안건
+          </h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+            별표(★)로 체크한 기업 소식을 모아 회의 안건으로 복사할 수 있습니다.
+          </p>
+        </div>
+        <button id="closeBookmarkModalBtn" type="button" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">
+          ✕
+        </button>
+      </div>
+
+      <div id="bookmarkListContainer" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+
+      <div class="p-4 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/50 flex items-center gap-2">
+        <button id="copyBookmarksBtn" type="button" class="flex-1 py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
+          선택 안건 요약 복사
+        </button>
+        <button id="clearBookmarksBtn" type="button" class="py-2.5 px-3 rounded-xl bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-semibold transition">
+          전체 비우기
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 토스트 메시지 박스 (alert() 대체) -->
+  <div id="toastBox" class="no-print fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="px-4 py-3 rounded-xl bg-slate-900 dark:bg-blue-600 text-white text-xs sm:text-sm font-semibold shadow-xl flex items-center gap-2">
+      <span id="toastIcon">✓</span>
+      <span id="toastMessage">복사되었습니다.</span>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. 주간 리포트 구조화 데이터 (2026.12.14 ~ 2026.12.21 실제 검증 데이터)
+    // =========================================================================
+    const REPORT_META = {
+      period: '2026년 12월 14일(월) ~ 2026년 12월 21일(월)',
+      shortPeriod: '2026.12.14 ~ 12.21',
+      summary: [
+        'AI 데이터센터·차세대 원전(SMR) 가속화: 현대건설이 현대차그룹 새만금 AI 데이터센터 SPC에 555억 원을 출자하고, 삼성물산(영국)·DL이앤씨(미국)의 해외 SMR 협력 프로젝트가 구체화되며 전력·AI 인프라 중심의 신사업 경쟁이 치열해지고 있습니다.',
+        '친환경 에너지 및 스마트 주거 물류 MOU 확대: 대우건설(보령시 수소·신재생)과 동부건설 컨소시엄(군산항 1,200억 원 해상풍력 전용항만)이 지자체와 에너지 인프라 협약을 체결했으며, GS건설은 한진과 공동주택 로봇 배송 MOU로 주거 서비스 차별화에 나섰습니다.',
+        '기존 신사업 리밸런싱 본격화: SK에코플랜트가 환경 자회사 SK TES 매각 절차에 착수하며, 단순 외형 확장 단계를 지나 반도체·AI 등 고수익 핵심 신사업 중심으로 포트폴리오를 재편하는 흐름이 뚜렷해졌습니다.',
+      ],
+    };
+
+    const COMPANIES_DATA = [
+      // --- 10대 건설사 (필수 포함 1~10) ---
+      {
+        id: 'samsung',
+        group: 'top10',
+        rank: 1,
+        name: '삼성물산(주)',
+        shortName: '삼성물산',
+        hasNews: true,
+        categoryKey: 'SMR',
+        categoryLabel: '차세대 원전(SMR)',
+        field: '차세대 원전(SMR) / 친환경 에너지',
+        actionType: '기존 협력 진전',
+        highlightMetric: '영국 SMR 14기 · 350억 파운드',
+        content:
+          '삼성물산이 설계·조달·시공(EPC) 협력사로 참여하는 폴란드 SGE(옛 신토스그린에너지) 컨소시엄이 영국 3개 부지에 GE버노바히타치의 BWRX-300 소형모듈원전(SMR) 14기(총 4.2GW, 총사업비 350억 파운드)를 민간 자금으로 건설하는 제안서를 제출해 영국 정부가 심층 검토에 착수했습니다. 추진팀에는 영국 랭오루크, 캐나다 에이콘그룹, 구글클라우드 등이 함께 참여하며 2034년 첫 가동을 목표로 하고 있습니다.',
+        footnote: '금주 신규 단독 MOU·투자는 없으며 기존 SMR 협력 사업의 진전 사항',
+        implication:
+          '글로벌 빅테크(구글클라우드 등)와 민간 금융이 결합된 해외 SMR 개발 컨소시엄 참여 모델을 벤치마킹해 초기 개발 단계부터 파트너십을 선점할 필요가 있습니다.',
+        sourceTitle: '삼성물산 참여 英 소형원전 14기…영국 전력 수요 11% 충당 전망',
+        sourceUrl: 'https://mobile.newsis.com/view/NISX20261221_0003917562',
+        sourceDomain: '뉴시스',
+      },
+      {
+        id: 'hyundai',
+        group: 'top10',
+        rank: 2,
+        name: '현대건설(주)',
+        shortName: '현대건설',
+        hasNews: true,
+        categoryKey: 'AI_DC',
+        categoryLabel: 'AI 데이터센터',
+        field: 'AI 데이터센터 / 지분 투자 및 투자협약(MOU)',
+        actionType: '지분 투자 · MOU',
+        highlightMetric: 'SPC 555.5억 출자 · 1단계 165MW',
+        content:
+          "현대차그룹이 지난 18일 새만금개발청 등 관계기관과 새만금 AI 데이터센터(1단계 165MW, 건립 2조 7,000억 원·AI 인프라 2조 2,000억 원 투입, 코로케이션 유치 포함 총 10조 원 전망) 및 태양광 발전 투자협약을 체결했습니다. 이에 맞춰 현대건설은 전담 특수목적법인(SPC) '에이치엠지에이아이데이터센터'에 2027~2031년 4회에 걸쳐 총 555억 5,000만 원을 출자하기로 결정했습니다.",
+        footnote: '',
+        implication:
+          '단순 데이터센터 도급 시공을 넘어 직접 지분 출자를 통해 초대형 AI 인프라 개발·시공 주도권을 확보하는 디벨로퍼형 사업 구조 확산에 주목해야 합니다.',
+        sourceTitle: '현대건설, 새만금 AI 데이터센터에 555억 투입',
+        sourceUrl: 'https://www.bloter.net/news/articleView.html?idxno=682026',
+        sourceDomain: '블로터',
+      },
+      {
+        id: 'gs',
+        group: 'top10',
+        rank: 3,
+        name: '지에스건설(주)',
+        shortName: 'GS건설',
+        hasNews: true,
+        categoryKey: 'SMART_LIVING',
+        categoryLabel: '스마트 주거·로봇',
+        field: '스마트 주거 / 로보틱스·물류 서비스 (MOU)',
+        actionType: 'MOU 체결',
+        highlightMetric: '한진 협력 · 2027.03 실증',
+        content:
+          "GS건설(허윤홍 대표)은 종합물류기업 한진(조현민 사장)과 경기 용인시 GS건설 PoC센터에서 '미래 공동주택 로봇 배송 물류 혁신 및 입주민 특화 서비스 발굴' 업무협약(MOU)을 체결했습니다. 양사는 휴머노이드 및 무인 로봇이 자이(Xi) 아파트 세대 현관 앞까지 배송하는 체계를 구축하고, 2027년 3월부터 3개월간 공동 실증(시범운영)을 추진할 계획입니다.",
+        footnote: '',
+        implication:
+          '향후 하이엔드 정비사업 수주전에서 로봇 친화적 단지 설계 및 물류 기업 연계 서비스가 핵심 차별화 요소로 부각될 가능성이 높습니다.',
+        sourceTitle: "한진-GS건설, '로봇 배송' 협약…아파트 단지 3개월 시범운영",
+        sourceUrl: 'https://www.yna.co.kr/view/AKR20261214039200030',
+        sourceDomain: '연합뉴스',
+      },
+      {
+        id: 'hec',
+        group: 'top10',
+        rank: 4,
+        name: '현대엔지니어링(주)',
+        shortName: '현대엔지니어링',
+        hasNews: false,
+        categoryKey: 'NONE',
+        categoryLabel: '특이사항 없음',
+        field: '해당 없음',
+        actionType: '특이사항 없음',
+        highlightMetric: '',
+        content:
+          '해당 주간 신규 신사업 진출, M&A, 지분 투자, MOU 체결 및 신제품·신서비스 출시 관련 주요 특이사항 없음.',
+        footnote: '기존 12월 1일 출시된 통합 전기차 충전 서비스 관련 재무 현황 보도 및 조직 개편 보도는 분석 규칙에 따라 제외',
+        implication: '특이사항 없음.',
+        sourceTitle: '',
+        sourceUrl: '',
+        sourceDomain: '',
+      },
+      {
+        id: 'daewoo',
+        group: 'top10',
+        rank: 5,
+        name: '(주)대우건설',
+        shortName: '대우건설',
+        hasNews: true,
+        categoryKey: 'GREEN_ENERGY',
+        categoryLabel: '친환경 에너지',
+        field: '친환경 에너지 / 수소·신재생에너지 (MOU)',
+        actionType: 'MOU 체결',
+        highlightMetric: '보령시·수소협회 3자 협약',
+        content:
+          "대우건설은 충남 보령시, 한국수소연료전지산업협회와 '신재생에너지 산업 육성 업무협약(MOU)'을 체결했습니다. 석탄화력발전소 폐지 지역의 에너지 전환에 대응해 수소·태양광·풍력 사업을 공동 발굴하며, 보령시의 행·재정적 지원과 협회의 네트워크 자문을 바탕으로 대우건설이 사업개발·건설·운영 관점의 사업성 검토 및 추진방안 마련을 맡습니다.",
+        footnote: '',
+        implication:
+          '석탄화력 폐지 예정 지자체와 협회를 연계해 초기 단계에서부터 에너지 전환 신사업 파이프라인을 선제적으로 확보하는 영업 전략을 참고할 만합니다.',
+        sourceTitle: '보령시-수소연료전지산업협회-대우건설, 신재생에너지 육성 협약',
+        sourceUrl: 'https://www.yna.co.kr/view/AKR20261221100400063',
+        sourceDomain: '연합뉴스',
+      },
+      {
+        id: 'dl',
+        group: 'top10',
+        rank: 6,
+        name: '디엘이앤씨(주)',
+        shortName: 'DL이앤씨',
+        hasNews: true,
+        categoryKey: 'SMR',
+        categoryLabel: '차세대 원전(SMR)',
+        field: '차세대 원전(SMR) (기존 지분투자·협력 진전)',
+        actionType: '기존 협력 진전',
+        highlightMetric: '아마존 美 SMR 12기 협력사 낙점',
+        content:
+          '금주 자체 신규 MOU·투자 발표는 없으나, DL이앤씨가 2023년 2,000만 달러(약 270억 원)를 지분 투자하고 올해 3월 1,000만 달러(약 134억 원) 규모 SMR 표준화 설계 계약을 체결한 미국 엑스에너지(X-energy)가 아마존의 펜실베이니아 SMR 12기 투자 사업 협력사로 낙점되었습니다. 이에 따라 DL이앤씨(EPC)와 DL에너지(개발·투자·운영)의 북미 SMR 사업 참여 확대가 예상됩니다.',
+        footnote: '기존 지분투자 및 표준화 설계 계약 파트너사의 대형 수주 진전 사항',
+        implication:
+          '유망 해외 원천기술사에 대한 선제적 지분 투자와 표준화 설계 참여가 글로벌 빅테크 발주 프로젝트의 후속 EPC 수주 기회로 연결되는 사례입니다.',
+        sourceTitle: '아마존, 美펜실베이니아에 SMR 12기 투자 추진....DL이앤씨·두산에너빌 협력 엑스에너지 낙점',
+        sourceUrl: 'https://www.theguru.co.kr/news/article.html?no=111298',
+        sourceDomain: '더구루',
+      },
+      {
+        id: 'lotte',
+        group: 'top10',
+        rank: 7,
+        name: '롯데건설(주)',
+        shortName: '롯데건설',
+        hasNews: false,
+        categoryKey: 'NONE',
+        categoryLabel: '특이사항 없음',
+        field: '해당 없음',
+        actionType: '특이사항 없음',
+        highlightMetric: '',
+        content:
+          '해당 주간 신사업 진출, M&A, 지분 투자, MOU 체결 및 신제품·신서비스 출시 관련 주요 특이사항 없음.',
+        footnote: '',
+        implication: '특이사항 없음.',
+        sourceTitle: '',
+        sourceUrl: '',
+        sourceDomain: '',
+      },
+      {
+        id: 'posco',
+        group: 'top10',
+        rank: 8,
+        name: '(주)포스코이앤씨',
+        shortName: '포스코이앤씨',
+        hasNews: false,
+        categoryKey: 'NONE',
+        categoryLabel: '특이사항 없음',
+        field: '해당 없음',
+        actionType: '특이사항 없음',
+        highlightMetric: '',
+        content:
+          '해당 주간 신사업 진출, M&A, 지분 투자, MOU 체결 및 신제품·신서비스 출시 관련 주요 특이사항 없음.',
+        footnote: '3분기 누적 실적 흑자 전환 보도는 분석 규칙에 따라 제외',
+        implication: '특이사항 없음.',
+        sourceTitle: '',
+        sourceUrl: '',
+        sourceDomain: '',
+      },
+      {
+        id: 'skeco',
+        group: 'top10',
+        rank: 9,
+        name: '에스케이에코플랜트(주)',
+        shortName: 'SK에코플랜트',
+        hasNews: true,
+        categoryKey: 'MNA',
+        categoryLabel: 'M&A·포트폴리오 재편',
+        field: 'M&A(자회사 매각 추진) / 반도체 중심 포트폴리오 재편',
+        actionType: 'M&A · 리밸런싱',
+        highlightMetric: '자회사 SK TES 매각 타진',
+        content:
+          "SK에코플랜트가 2022년 10억 달러 이상에 인수했던 전기·전자 폐기물 및 폐배터리 리사이클링 자회사 'SK TES' 매각을 위해 최근 외국계 투자은행(IB)을 통해 해외 기업 및 재무적투자자(FI) 대상 인수 의향 타진에 착수한 것으로 알려졌습니다. 기존 환경사업을 정리하고 반도체 설비·소재 및 산업용 가스 중심의 사업 구조로 재편을 마무리하는 수순으로 평가됩니다.",
+        footnote: '회사 측은 "다양한 방안을 검토 중이나 결정된 바 없다"는 입장',
+        implication:
+          '친환경 M&A 이후 수익성·재무부담 점검을 거쳐 고수익 하이테크 분야로 과감히 리밸런싱하는 동종사의 자본 배분 전략을 면밀히 주시해야 합니다.',
+        sourceTitle: 'SK에코플랜트, SK TES 매각 시동…반도체 중심 재편 마지막 퍼즐',
+        sourceUrl: 'https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780110.html',
+        sourceDomain: '인베스트조선',
+      },
+      {
+        id: 'hdc',
+        group: 'top10',
+        rank: 10,
+        name: '아이파크현대산업개발(주)',
+        shortName: 'HDC현대산업개발',
+        hasNews: false,
+        categoryKey: 'NONE',
+        categoryLabel: '특이사항 없음',
+        field: '해당 없음',
+        actionType: '특이사항 없음',
+        highlightMetric: '',
+        content:
+          '해당 주간 신사업 진출, M&A, 지분 투자, MOU 체결 및 신제품·신서비스 출시 관련 주요 특이사항 없음.',
+        footnote: '숙대입구역세권 도시정비사업 수주 및 공정거래 CP 평가 보도는 분석 규칙에 따라 제외',
+        implication: '특이사항 없음.',
+        sourceTitle: '',
+        sourceUrl: '',
+        sourceDomain: '',
+      },
+
+      // --- 기타 국내 건설사 특이사항 ---
+      {
+        id: 'dongbu',
+        group: 'others',
+        rank: 11,
+        name: '동부건설(주)',
+        shortName: '동부건설 컨소시엄',
+        subLabel: '컨소시엄: 동부건설·HJ중공업·동방',
+        hasNews: true,
+        categoryKey: 'GREEN_ENERGY',
+        categoryLabel: '친환경 에너지',
+        field: '친환경 에너지 인프라 / 해상풍력 지원항만 민간투자 (MOU)',
+        actionType: 'MOU 체결',
+        highlightMetric: '군산항 1,200억 민자 · 11만㎡',
+        content:
+          "동부건설을 대표사로 한 컨소시엄(동부건설·HJ중공업·동방)이 전북특별자치도 및 군산시와 '군산항 해상풍력 지원항만 개발 업무협약(MOU)'을 체결했습니다. 비관리청 항만개발(민간투자) 방식으로 내년부터 2030년까지 약 1,200억 원을 투입해 군산항 7부두 75번 선석에 11만㎡ 규모의 초대형 해상풍력 기자재 전용항만을 조성·운영할 계획이며, 연내 해양수산부에 사업 제안서를 제출할 예정입니다.",
+        footnote: '',
+        implication:
+          '중견 건설사들도 해상풍력 발전소 자체 시공뿐 아니라 지원항만 등 배후 인프라 민자사업으로 진입해 장기 운영 수익 모델을 발굴하고 있어 틈새 인프라 시장 모니터링이 필요합니다.',
+        sourceTitle: '군산항 해상풍력 부두 1200억 민자 개발…"2030년 완공"',
+        sourceUrl: 'https://mobile.newsis.com/view/NISX20261221_0003918217',
+        sourceDomain: '뉴시스',
+      },
+      {
+        id: 'hanwha',
+        group: 'others',
+        rank: 12,
+        name: '㈜한화 건설부문',
+        shortName: '한화 건설부문',
+        subLabel: '데이터센터 특화 공법·신기술',
+        hasNews: true,
+        categoryKey: 'AI_DC',
+        categoryLabel: 'AI 데이터센터',
+        field: 'AI 데이터센터 / 차세대 전력·냉각 기술',
+        actionType: '기술·사업 확대',
+        highlightMetric: '누적 13개 실적 · 직류(DC) 배전',
+        content:
+          "한화 건설부문은 누적 13개 데이터센터 수행 실적(준공 10개, 시공 중 3개)을 기반으로 창원 국방 AI 데이터센터(최종 180MW) 1단계 공사, 도심형 엣지 데이터센터 'Y-eDC', 기존 건물 리모델링 등 포트폴리오 다각화 및 기술력 강화 현황을 발표했습니다. 특히 한국전력·LG전자와 직류(DC) 배전 데이터센터 구축 MOU를 체결해 'Y-eDC'에 실제 적용 중이며, 산학연 컨소시엄으로 에너지 효율화 국책과제도 수행하고 있습니다.",
+        footnote: '',
+        implication:
+          '도심형 엣지 데이터센터 및 기존 건물 리모델링, 직류(DC) 배전 등 전력 효율 특화 공법이 향후 데이터센터 수주 경쟁의 핵심 기술력으로 자리 잡고 있습니다.',
+        sourceTitle: '한화 건설부문, AI 데이터센터 기술력 ‘박차’…도시정비 누적 수주 2.5조 돌파',
+        sourceUrl: 'https://www.mk.co.kr/news/realestate/12235305',
+        sourceDomain: '매일경제',
+      },
+    ];
+
+    // 카테고리 메타데이터 (차트 색상 & 배지 스타일 통일)
+    const CATEGORY_META = {
+      ALL: { label: '전체 보기', color: '#334155', badge: 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300' },
+      AI_DC: { label: 'AI 데이터센터', color: '#2563EB', badge: 'bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-300' },
+      SMR: { label: '차세대 원전(SMR)', color: '#7C3AED', badge: 'bg-violet-100 text-violet-800 dark:bg-violet-900/50 dark:text-violet-300' },
+      GREEN_ENERGY: { label: '친환경 에너지', color: '#059669', badge: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300' },
+      SMART_LIVING: { label: '스마트 주거·로봇', color: '#0891B2', badge: 'bg-cyan-100 text-cyan-800 dark:bg-cyan-900/50 dark:text-cyan-300' },
+      MNA: { label: 'M&A·포트폴리오 재편', color: '#D97706', badge: 'bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300' },
+      NONE: { label: '특이사항 없음', color: '#94A3B8', badge: 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400' },
+    };
+
+    // =========================================================================
+    // 2. 애플리케이션 상태 관리
+    // =========================================================================
+    const state = {
+      selectedCategory: 'ALL',
+      searchQuery: '',
+      activeOnly: false,
+      viewMode: 'card', // 'card' | 'table'
+      bookmarks: new Set(['hyundai', 'skeco']), // 기본 샘플 안건 2건 지정 (사용자가 자유롭게 변경 가능)
+      hoveredDonutSlice: -1,
+      donutSlices: [], // Canvas 히트 테스트용 각도 저장
+    };
+
+    // =========================================================================
+    // 3. 유틸리티 함수 (토스트, 클립보드 복사)
+    // =========================================================================
+    let toastTimer = null;
+    function showToast(message, icon = '✓') {
+      const box = document.getElementById('toastBox');
+      const msgEl = document.getElementById('toastMessage');
+      const iconEl = document.getElementById('toastIcon');
+      if (!box || !msgEl) return;
+
+      msgEl.textContent = message;
+      iconEl.textContent = icon;
+      box.classList.remove('translate-y-20', 'opacity-0');
+      box.classList.add('translate-y-0', 'opacity-100');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.add('translate-y-20', 'opacity-0');
+        box.classList.remove('translate-y-0', 'opacity-100');
+      }, 2600);
+    }
+
+    /**
+     * iFrame 환경을 고려하여 document.execCommand('copy')를 안전하게 사용하는 복사 유틸리티
+     */
+    function copyTextToClipboard(text, successMessage) {
+      try {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.top = '-9999px';
+        textarea.style.left = '-9999px';
+        document.body.appendChild(textarea);
+        textarea.select();
+        textarea.setSelectionRange(0, textarea.value.length);
+        const copied = document.execCommand('copy');
+        document.body.removeChild(textarea);
+        if (copied) {
+          showToast(successMessage || '클립보드에 복사되었습니다.');
+        } else {
+          showToast('복사에 실패했습니다. 브라우저 권한을 확인해 주세요.', '!');
+        }
+      } catch (err) {
+        console.error('Clipboard copy error:', err);
+        showToast('복사 중 오류가 발생했습니다.', '!');
+      }
+    }
+
+    function isDarkMode() {
+      return document.documentElement.classList.contains('dark');
+    }
+
+    // =========================================================================
+    // 4. HTML5 <canvas> 시각화 차트 렌더링 (HiDPI 대응 & 반응형 리사이즈)
+    // =========================================================================
+    function setupHiDPICanvas(canvas) {
+      const rect = canvas.getBoundingClientRect();
+      const dpr = window.devicePixelRatio || 1;
+      const width = Math.max(rect.width, 200);
+      const height = Math.max(rect.height, 160);
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      return { ctx, width, height };
+    }
+
+    /**
+     * 차트 1: 신사업 추진 분야별 분포 도넛 차트 (인터랙티브 호버 & 클릭 필터링)
+     */
+    function drawSectorDonutChart() {
+      const canvas = document.getElementById('sectorDonutCanvas');
+      if (!canvas) return;
+
+      try {
+        const { ctx, width, height } = setupHiDPICanvas(canvas);
+        ctx.clearRect(0, 0, width, height);
+
+        const activeCompanies = COMPANIES_DATA.filter((c) => c.hasNews);
+        const counts = {};
+        activeCompanies.forEach((c) => {
+          counts[c.categoryKey] = (counts[c.categoryKey] || 0) + 1;
+        });
+
+        const entries = Object.entries(counts)
+          .map(([key, count]) => ({
+            key,
+            label: CATEGORY_META[key].label,
+            color: CATEGORY_META[key].color,
+            count,
+          }))
+          .sort((a, b) => b.count - a.count);
+
+        const total = activeCompanies.length;
+        const cx = width / 2;
+        const cy = height / 2;
+        const outerRadius = Math.min(width, height) * 0.42;
+        const innerRadius = outerRadius * 0.6;
+
+        let currentAngle = -Math.PI / 2;
+        state.donutSlices = [];
+
+        entries.forEach((item, idx) => {
+          const sliceAngle = (item.count / total) * Math.PI * 2;
+          const startAngle = currentAngle;
+          const endAngle = currentAngle + sliceAngle;
+          const isHovered = state.hoveredDonutSlice === idx;
+          const isSelected = state.selectedCategory === item.key;
+
+          const rOut = isHovered || isSelected ? outerRadius + 7 : outerRadius;
+
+          ctx.beginPath();
+          ctx.arc(cx, cy, rOut, startAngle, endAngle);
+          ctx.arc(cx, cy, innerRadius, endAngle, startAngle, true);
+          ctx.closePath();
+
+          ctx.fillStyle = item.color;
+          ctx.globalAlpha =
+            state.selectedCategory === 'ALL' || isSelected || isHovered ? 1 : 0.35;
+          ctx.fill();
+
+          // 슬라이스 구분선
+          ctx.globalAlpha = 1;
+          ctx.strokeStyle = isDarkMode() ? '#0F172A' : '#FFFFFF';
+          ctx.lineWidth = 2.5;
+          ctx.stroke();
+
+          // 슬라이스 내부 수치 표시
+          const midAngle = (startAngle + endAngle) / 2;
+          const labelR = (rOut + innerRadius) / 2;
+          const lx = cx + Math.cos(midAngle) * labelR;
+          const ly = cy + Math.sin(midAngle) * labelR;
+          ctx.fillStyle = '#FFFFFF';
+          ctx.font = '700 12px Inter, "Noto Sans KR", sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(`${item.count}건`, lx, ly);
+
+          state.donutSlices.push({
+            ...item,
+            cx,
+            cy,
+            innerRadius,
+            outerRadius: rOut,
+            startAngle,
+            endAngle,
+          });
+
+          currentAngle = endAngle;
+        });
+
+        // 도넛 중앙 텍스트
+        ctx.fillStyle = isDarkMode() ? '#F8FAFC' : '#0F172A';
+        ctx.font = '800 24px Inter, "Noto Sans KR", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(`${total}건`, cx, cy - 8);
+
+        ctx.fillStyle = isDarkMode() ? '#94A3B8' : '#64748B';
+        ctx.font = '600 11px Inter, "Noto Sans KR", sans-serif';
+        ctx.fillText('금주 신사업 이슈', cx, cy + 14);
+
+        // 범례 업데이트
+        const legendEl = document.getElementById('donutLegend');
+        if (legendEl) {
+          legendEl.innerHTML = entries
+            .map((item) => {
+              const isSelected = state.selectedCategory === item.key;
+              return `
+                <button
+                  type="button"
+                  data-cat="${item.key}"
+                  class="donut-legend-btn flex items-center justify-between px-2.5 py-1.5 rounded-lg border transition text-left ${
+                    isSelected
+                      ? 'bg-slate-100 dark:bg-slate-800 border-slate-400 dark:border-slate-500 font-bold'
+                      : 'border-slate-100 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/60'
+                  }"
+                >
+                  <span class="flex items-center gap-2 truncate">
+                    <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:${item.color}"></span>
+                    <span class="truncate text-slate-700 dark:text-slate-200">${item.label}</span>
+                  </span>
+                  <span class="font-bold text-slate-900 dark:text-white ml-1">${item.count}</span>
+                </button>
+              `;
+            })
+            .join('');
+
+          legendEl.querySelectorAll('.donut-legend-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const cat = btn.dataset.cat;
+              state.selectedCategory = state.selectedCategory === cat ? 'ALL' : cat;
+              renderAll();
+            });
+          });
+        }
+      } catch (err) {
+        console.error('Donut chart draw error:', err);
+      }
+    }
+
+    /**
+     * 차트 2: 추진 유형별 가로 막대 차트 (Canvas)
+     */
+    function drawTypeBarChart() {
+      const canvas = document.getElementById('typeBarCanvas');
+      if (!canvas) return;
+
+      try {
+        const { ctx, width, height } = setupHiDPICanvas(canvas);
+        ctx.clearRect(0, 0, width, height);
+
+        const barData = [
+          { label: 'MOU 체결 (신규)', count: 3, color: '#059669', detail: 'GS건설·대우건설·동부건설' },
+          { label: '기존 협력·투자 진전', count: 2, color: '#7C3AED', detail: '삼성물산·DL이앤씨' },
+          { label: '지분 투자 · SPC 출자', count: 1, color: '#2563EB', detail: '현대건설 (555.5억)' },
+          { label: 'M&A · 포트폴리오 재편', count: 1, color: '#D97706', detail: 'SK에코플랜트 (SK TES)' },
+          { label: '신기술 · 사업 다각화', count: 1, color: '#0891B2', detail: '한화 건설부문 (DC 배전)' },
+        ];
+
+        const maxVal = Math.max(...barData.map((d) => d.count), 3);
+        const padLeft = width < 420 ? 118 : 148;
+        const padRight = width < 420 ? 38 : 138;
+        const padTop = 8;
+        const padBottom = 8;
+        const usableW = Math.max(width - padLeft - padRight, 60);
+        const rowH = (height - padTop - padBottom) / barData.length;
+        const barH = Math.min(rowH * 0.54, 22);
+
+        const dark = isDarkMode();
+
+        barData.forEach((d, idx) => {
+          const yCenter = padTop + rowH * idx + rowH / 2;
+          const barY = yCenter - barH / 2;
+          const barW = (d.count / maxVal) * usableW;
+
+          // 좌측 레이블
+          ctx.fillStyle = dark ? '#E2E8F0' : '#334155';
+          ctx.font = width < 420 ? '600 11px Inter, "Noto Sans KR", sans-serif' : '600 12px Inter, "Noto Sans KR", sans-serif';
+          ctx.textAlign = 'right';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(d.label, padLeft - 12, yCenter);
+
+          // 배경 트랙
+          ctx.fillStyle = dark ? '#1E293B' : '#F1F5F9';
+          drawRoundedRect(ctx, padLeft, barY, usableW, barH, 6);
+          ctx.fill();
+
+          // 실제 막대
+          ctx.fillStyle = d.color;
+          drawRoundedRect(ctx, padLeft, barY, Math.max(barW, 14), barH, 6);
+          ctx.fill();
+
+          // 막대 내부 또는 우측 수치
+          ctx.fillStyle = '#FFFFFF';
+          ctx.font = '700 11px Inter, "Noto Sans KR", sans-serif';
+          ctx.textAlign = 'right';
+          ctx.fillText(`${d.count}건`, padLeft + Math.max(barW, 28) - 8, yCenter);
+
+          // 우측 기업명 요약 (넓은 화면일 때)
+          if (width >= 420) {
+            ctx.fillStyle = dark ? '#94A3B8' : '#64748B';
+            ctx.font = '500 11px Inter, "Noto Sans KR", sans-serif';
+            ctx.textAlign = 'left';
+            ctx.fillText(d.detail, padLeft + usableW + 10, yCenter);
+          }
+        });
+      } catch (err) {
+        console.error('Bar chart draw error:', err);
+      }
+    }
+
+    function drawRoundedRect(ctx, x, y, w, h, r) {
+      const radius = Math.min(r, w / 2, h / 2);
+      ctx.beginPath();
+      ctx.moveTo(x + radius, y);
+      ctx.arcTo(x + w, y, x + w, y + h, radius);
+      ctx.arcTo(x + w, y + h, x, y + h, radius);
+      ctx.arcTo(x, y + h, x, y, radius);
+      ctx.arcTo(x, y, x + w, y, radius);
+      ctx.closePath();
+    }
+
+    /**
+     * 도넛 차트 마우스 인터랙션 (호버 툴팁 & 클릭 필터링)
+     */
+    function bindDonutInteractions() {
+      const canvas = document.getElementById('sectorDonutCanvas');
+      const tooltip = document.getElementById('donutTooltip');
+      if (!canvas) return;
+
+      function getSliceIndexAt(clientX, clientY) {
+        const rect = canvas.getBoundingClientRect();
+        const x = clientX - rect.left;
+        const y = clientY - rect.top;
+
+        for (let i = 0; i < state.donutSlices.length; i++) {
+          const s = state.donutSlices[i];
+          const dx = x - s.cx;
+          const dy = y - s.cy;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist >= s.innerRadius && dist <= s.outerRadius + 6) {
+            let angle = Math.atan2(dy, dx);
+            if (angle < -Math.PI / 2) angle += Math.PI * 2;
+            if (angle >= s.startAngle && angle <= s.endAngle) {
+              return { index: i, slice: s, x, y };
+            }
+          }
+        }
+        return null;
+      }
+
+      canvas.addEventListener('mousemove', (e) => {
+        const hit = getSliceIndexAt(e.clientX, e.clientY);
+        if (hit) {
+          if (state.hoveredDonutSlice !== hit.index) {
+            state.hoveredDonutSlice = hit.index;
+            drawSectorDonutChart();
+          }
+          if (tooltip) {
+            tooltip.textContent = `${hit.slice.label}: ${hit.slice.count}건 (클릭하여 필터링)`;
+            tooltip.style.left = `${Math.min(hit.x + 12, canvas.clientWidth - 150)}px`;
+            tooltip.style.top = `${Math.max(hit.y - 32, 6)}px`;
+            tooltip.classList.remove('hidden');
+          }
+        } else {
+          if (state.hoveredDonutSlice !== -1) {
+            state.hoveredDonutSlice = -1;
+            drawSectorDonutChart();
+          }
+          if (tooltip) tooltip.classList.add('hidden');
+        }
+      });
+
+      canvas.addEventListener('mouseleave', () => {
+        state.hoveredDonutSlice = -1;
+        drawSectorDonutChart();
+        if (tooltip) tooltip.classList.add('hidden');
+      });
+
+      canvas.addEventListener('click', (e) => {
+        const hit = getSliceIndexAt(e.clientX, e.clientY);
+        if (hit) {
+          const clickedCat = hit.slice.key;
+          state.selectedCategory = state.selectedCategory === clickedCat ? 'ALL' : clickedCat;
+          renderAll();
+          showToast(
+            state.selectedCategory === 'ALL'
+              ? '전체 분야 보기로 전환했습니다.'
+              : `'${hit.slice.label}' 분야만 필터링했습니다.`
+          );
+        }
+      });
+    }
+
+    // =========================================================================
+    // 5. UI 컴포넌트 렌더링 (퀵 점프, 필터 칩, 카드형/테이블형 리포트, 북마크)
+    // =========================================================================
+    function renderQuickJumpGrid() {
+      const grid = document.getElementById('quickJumpGrid');
+      if (!grid) return;
+
+      const top10 = COMPANIES_DATA.filter((c) => c.group === 'top10');
+      grid.innerHTML = top10
+        .map((c) => {
+          return `
+            <a
+              href="#company-${c.id}"
+              class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium transition ${
+                c.hasNews
+                  ? 'bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-900/60 text-slate-800 dark:text-slate-100 hover:bg-emerald-100 dark:hover:bg-emerald-900/50'
+                  : 'bg-slate-50 dark:bg-slate-800/50 border-slate-200 dark:border-slate-800 text-slate-400 dark:text-slate-500 hover:text-slate-600'
+              }"
+            >
+              <span class="w-2 h-2 rounded-full shrink-0 ${c.hasNews ? 'bg-emerald-500' : 'bg-slate-300 dark:bg-slate-600'}"></span>
+              <span class="truncate">${c.rank}. ${c.shortName}</span>
+            </a>
+          `;
+        })
+        .join('');
+    }
+
+    function renderCategoryFilters() {
+      const bar = document.getElementById('categoryFilterBar');
+      if (!bar) return;
+
+      const filterKeys = ['ALL', 'AI_DC', 'SMR', 'GREEN_ENERGY', 'SMART_LIVING', 'MNA'];
+      bar.innerHTML = filterKeys
+        .map((key) => {
+          const meta = CATEGORY_META[key];
+          const count =
+            key === 'ALL'
+              ? COMPANIES_DATA.length
+              : COMPANIES_DATA.filter((c) => c.categoryKey === key).length;
+          const active = state.selectedCategory === key;
+          return `
+            <button
+              type="button"
+              data-filter="${key}"
+              class="filter-chip inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold transition border ${
+                active
+                  ? 'bg-slate-900 dark:bg-blue-600 text-white border-slate-900 dark:border-blue-600 shadow-sm'
+                  : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700'
+              }"
+            >
+              <span>${meta.label}</span>
+              <span class="px-1.5 py-0.2 rounded-full text-[10px] ${
+                active ? 'bg-white/20 text-white' : 'bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300'
+              }">${count}</span>
+            </button>
+          `;
+        })
+        .join('');
+
+      bar.querySelectorAll('.filter-chip').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.selectedCategory = btn.dataset.filter;
+          renderAll();
+        });
+      });
+    }
+
+    function filterCompanies(group) {
+      const q = state.searchQuery.trim().toLowerCase();
+      return COMPANIES_DATA.filter((c) => {
+        if (c.group !== group) return false;
+        if (state.activeOnly && !c.hasNews) return false;
+        if (state.selectedCategory !== 'ALL' && c.categoryKey !== state.selectedCategory) {
+          return false;
+        }
+        if (q) {
+          const haystack = `${c.name} ${c.shortName} ${c.field} ${c.content} ${c.implication} ${c.categoryLabel} ${c.actionType}`.toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    /**
+     * 뉴스레터 카드 HTML 생성
+     */
+    function buildCompanyCardHTML(c) {
+      const meta = CATEGORY_META[c.categoryKey] || CATEGORY_META.NONE;
+      const isBookmarked = state.bookmarks.has(c.id);
+      const rankBadge =
+        c.group === 'top10'
+          ? `<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg text-xs font-extrabold ${
+              c.hasNews
+                ? 'bg-slate-900 dark:bg-blue-600 text-white'
+                : 'bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400'
+            }">${String(c.rank).padStart(2, '0')}</span>`
+          : `<span class="inline-flex items-center justify-center px-2 h-7 rounded-lg text-[11px] font-extrabold bg-emerald-700 text-white">기타</span>`;
+
+      // 특이사항이 없는 10대 건설사는 깔끔하고 컴팩트한 카드로 표현
+      if (!c.hasNews) {
+        return `
+          <article id="company-${c.id}" class="print-break-avoid rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/80 dark:border-slate-800 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1.5">
+              <div class="flex items-center gap-2.5">
+                ${rankBadge}
+                <h3 class="text-base font-bold text-slate-600 dark:text-slate-300">${c.name}</h3>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
+                  특이사항 없음
+                </span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 sm:pl-9">
+                ${c.content}
+                ${c.footnote ? `<span class="block text-[11px] text-slate-400 dark:text-slate-500 mt-0.5">※ ${c.footnote}</span>` : ''}
+              </p>
+            </div>
+          </article>
+        `;
+      }
+
+      // 신사업 이슈가 있는 기업은 풍부한 에디토리얼 뉴스레터 카드로 표현
+      return `
+        <article id="company-${c.id}" class="print-break-avoid rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow overflow-hidden">
+          <!-- 상단 컬러 포인트 바 -->
+          <div class="h-1.5 w-full" style="background-color: ${meta.color};"></div>
+
+          <div class="p-5 sm:p-6 space-y-4">
+            <!-- 카드 헤더 -->
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div class="flex items-start gap-3">
+                ${rankBadge}
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">${c.name}</h3>
+                    <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${meta.badge}">
+                      ${c.categoryLabel}
+                    </span>
+                    <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                      ${c.actionType}
+                    </span>
+                  </div>
+                  ${c.subLabel ? `<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${c.subLabel}</p>` : ''}
+                </div>
+              </div>
+
+              <!-- 핵심 수치 뱃지 + 북마크 버튼 -->
+              <div class="flex items-center gap-2">
+                ${
+                  c.highlightMetric
+                    ? `<span class="px-3 py-1 rounded-lg bg-slate-900/5 dark:bg-white/10 text-slate-800 dark:text-slate-200 text-xs font-bold">
+                        ${c.highlightMetric}
+                       </span>`
+                    : ''
+                }
+                <button
+                  type="button"
+                  data-bookmark-id="${c.id}"
+                  class="no-print bookmark-toggle-btn p-2 rounded-lg border transition ${
+                    isBookmarked
+                      ? 'bg-amber-50 dark:bg-amber-950/60 border-amber-300 dark:border-amber-700 text-amber-500'
+                      : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-400 hover:text-amber-500'
+                  }"
+                  title="전략회의 관심 안건 추가/해제"
+                >
+                  ${isBookmarked ? '★' : '☆'}
+                </button>
+              </div>
+            </div>
+
+            <!-- 추진 분야 -->
+            <div class="text-xs sm:text-sm">
+              <span class="font-bold text-slate-500 dark:text-slate-400 mr-2">추진 분야</span>
+              <span class="font-semibold text-slate-800 dark:text-slate-200">${c.field}</span>
+            </div>
+
+            <!-- 핵심 내용 -->
+            <div class="text-sm sm:text-[15px] text-slate-700 dark:text-slate-300 leading-relaxed space-y-1.5">
+              <p>${c.content}</p>
+              ${
+                c.footnote
+                  ? `<p class="text-xs text-slate-500 dark:text-slate-400 italic">※ ${c.footnote}</p>`
+                  : ''
+              }
+            </div>
+
+            <!-- 우리 회사 시사점 콜아웃 -->
+            <div class="rounded-xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-900/50 p-4 flex items-start gap-3">
+              <span class="text-base shrink-0 mt-0.5">💡</span>
+              <div class="text-xs sm:text-sm leading-relaxed">
+                <span class="font-extrabold text-amber-900 dark:text-amber-300 block mb-0.5">우리 회사 전략 시사점</span>
+                <span class="text-amber-950/90 dark:text-amber-100/90">${c.implication}</span>
+              </div>
+            </div>
+
+            <!-- 출처 링크 -->
+            <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <a
+                href="${c.sourceUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 font-semibold text-blue-600 dark:text-blue-400 hover:underline break-all"
+              >
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>[${c.sourceDomain}] ${c.sourceTitle}</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    /**
+     * 요약 테이블형 HTML 생성
+     */
+    function buildTableHTML(list) {
+      if (list.length === 0) {
+        return `<div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-8 text-center text-sm text-slate-500">조건에 해당하는 기업이 없습니다.</div>`;
+      }
+      return `
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[720px]">
+            <thead>
+              <tr class="bg-slate-50 dark:bg-slate-800/70 border-b border-slate-200 dark:border-slate-800 text-xs font-bold text-slate-600 dark:text-slate-300">
+                <th class="py-3 px-4 w-44">기업명</th>
+                <th class="py-3 px-4 w-36">추진 분야</th>
+                <th class="py-3 px-4">핵심 내용 및 시사점</th>
+                <th class="py-3 px-4 w-32 text-right">출처</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 dark:divide-slate-800 text-xs sm:text-sm">
+              ${list
+                .map((c) => {
+                  const meta = CATEGORY_META[c.categoryKey] || CATEGORY_META.NONE;
+                  return `
+                    <tr id="company-${c.id}" class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40 transition">
+                      <td class="py-3.5 px-4 align-top">
+                        <div class="font-bold text-slate-900 dark:text-white">${c.group === 'top10' ? `${c.rank}. ` : ''}${c.name}</div>
+                        ${c.highlightMetric ? `<div class="text-[11px] text-blue-600 dark:text-blue-400 font-semibold mt-1">${c.highlightMetric}</div>` : ''}
+                      </td>
+                      <td class="py-3.5 px-4 align-top">
+                        <span class="inline-block px-2 py-0.5 rounded-full text-[11px] font-bold ${meta.badge}">
+                          ${c.categoryLabel}
+                        </span>
+                      </td>
+                      <td class="py-3.5 px-4 align-top space-y-1.5">
+                        <p class="${c.hasNews ? 'text-slate-700 dark:text-slate-200' : 'text-slate-400 dark:text-slate-500'} leading-relaxed">${c.content}</p>
+                        ${c.hasNews ? `<p class="text-xs text-amber-800 dark:text-amber-300 font-medium">💡 ${c.implication}</p>` : ''}
+                      </td>
+                      <td class="py-3.5 px-4 align-top text-right">
+                        ${
+                          c.sourceUrl
+                            ? `<a href="${c.sourceUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline">${c.sourceDomain} ↗</a>`
+                            : `<span class="text-slate-400">-</span>`
+                        }
+                      </td>
+                    </tr>
+                  `;
+                })
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderCompanySections() {
+      const top10List = filterCompanies('top10');
+      const othersList = filterCompanies('others');
+
+      const top10Container = document.getElementById('top10Container');
+      const othersContainer = document.getElementById('othersContainer');
+      const top10Label = document.getElementById('top10CountLabel');
+      const othersLabel = document.getElementById('othersCountLabel');
+
+      if (top10Label) top10Label.textContent = `총 ${top10List.length}개사 표시 중`;
+      if (othersLabel) othersLabel.textContent = `총 ${othersList.length}개사 표시 중`;
+
+      if (state.viewMode === 'table') {
+        top10Container.innerHTML = buildTableHTML(top10List);
+        othersContainer.innerHTML = buildTableHTML(othersList);
+      } else {
+        top10Container.innerHTML =
+          top10List.length > 0
+            ? `<div class="space-y-4">${top10List.map(buildCompanyCardHTML).join('')}</div>`
+            : `<div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-8 text-center text-sm text-slate-500">조건에 해당하는 10대 건설사가 없습니다.</div>`;
+
+        othersContainer.innerHTML =
+          othersList.length > 0
+            ? `<div class="grid grid-cols-1 gap-4">${othersList.map(buildCompanyCardHTML).join('')}</div>`
+            : `<div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-8 text-center text-sm text-slate-500">조건에 해당하는 기타 건설사가 없습니다.</div>`;
+      }
+
+      // 북마크 토글 이벤트 바인딩
+      document.querySelectorAll('.bookmark-toggle-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.bookmarkId;
+          if (state.bookmarks.has(id)) {
+            state.bookmarks.delete(id);
+            showToast('전략회의 관심 안건에서 제외했습니다.');
+          } else {
+            state.bookmarks.add(id);
+            showToast('전략회의 관심 안건에 추가했습니다.', '★');
+          }
+          renderCompanySections();
+          renderBookmarks();
+        });
+      });
+    }
+
+    function renderBookmarks() {
+      const badge = document.getElementById('bookmarkCountBadge');
+      const container = document.getElementById('bookmarkListContainer');
+      if (badge) badge.textContent = String(state.bookmarks.size);
+      if (!container) return;
+
+      const items = COMPANIES_DATA.filter((c) => state.bookmarks.has(c.id));
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 text-xs text-slate-400 space-y-2">
+            <div class="text-2xl">☆</div>
+            <p>아직 선택된 전략회의 안건이 없습니다.<br/>기업 카드 우측 상단의 별표(☆)를 눌러 추가해 보세요.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = items
+        .map(
+          (c) => `
+          <div class="rounded-xl p-4 bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm text-slate-900 dark:text-white">${c.name}</span>
+              <button type="button" data-remove-bm="${c.id}" class="remove-bm-btn text-xs text-slate-400 hover:text-rose-500">삭제</button>
+            </div>
+            <div class="text-xs font-semibold text-blue-600 dark:text-blue-400">${c.field}</div>
+            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">💡 ${c.implication}</p>
+          </div>
+        `
+        )
+        .join('');
+
+      container.querySelectorAll('.remove-bm-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.bookmarks.delete(btn.dataset.removeBm);
+          renderCompanySections();
+          renderBookmarks();
+        });
+      });
+    }
+
+    // 전체 리포트 텍스트 생성 (복사용)
+    function generateFullNewsletterText() {
+      const lines = [
+        `[주간 뉴스레터] 국내 건설사 신사업 추진 현황 (${REPORT_META.shortPeriod})`,
+        '',
+        '## 📌 이번 주 핵심 요약 (3줄)',
+        ...REPORT_META.summary.map((s) => `- ${s}`),
+        '',
+        '## 🏢 10대 건설사 신사업 추진 현황',
+      ];
+
+      COMPANIES_DATA.filter((c) => c.group === 'top10').forEach((c) => {
+        lines.push(`\n### ${c.rank}. ${c.name}`);
+        lines.push(`- 추진 분야: ${c.field}`);
+        lines.push(`- 핵심 내용: ${c.content}`);
+        lines.push(`- 우리 회사 시사점: ${c.implication}`);
+        lines.push(`- 출처: ${c.sourceUrl ? `${c.sourceTitle} (${c.sourceUrl})` : '해당 없음'}`);
+      });
+
+      lines.push('\n## 🏗️ 기타 국내 건설사 특이사항');
+      COMPANIES_DATA.filter((c) => c.group === 'others').forEach((c) => {
+        lines.push(`\n### ${c.name}${c.subLabel ? ` (${c.subLabel})` : ''}`);
+        lines.push(`- 추진 분야: ${c.field}`);
+        lines.push(`- 핵심 내용: ${c.content}`);
+        lines.push(`- 우리 회사 시사점: ${c.implication}`);
+        lines.push(`- 출처: ${c.sourceTitle} (${c.sourceUrl})`);
+      });
+
+      return lines.join('\n');
+    }
+
+    function renderAll() {
+      renderCategoryFilters();
+      renderCompanySections();
+      renderBookmarks();
+      drawSectorDonutChart();
+      drawTypeBarChart();
+    }
+
+    // =========================================================================
+    // 6. 이벤트 리스너 및 초기화
+    // =========================================================================
+    function initDashboard() {
+      // 시스템 다크모드 초기 감지
+      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.classList.add('dark');
+      }
+
+      // 퀵 점프 바 초기 렌더링
+      renderQuickJumpGrid();
+      renderAll();
+      bindDonutInteractions();
+
+      // 검색 입력
+      document.getElementById('searchInput').addEventListener('input', (e) => {
+        state.searchQuery = e.target.value;
+        renderCompanySections();
+      });
+
+      // 이슈 발생 기업만 보기 토글
+      document.getElementById('activeOnlyToggle').addEventListener('change', (e) => {
+        state.activeOnly = e.target.checked;
+        renderCompanySections();
+      });
+
+      // 뷰 모드 전환 (카드형 vs 요약표형)
+      const cardBtn = document.getElementById('cardViewBtn');
+      const tableBtn = document.getElementById('tableViewBtn');
+
+      function updateViewModeButtons() {
+        const activeCls = ['bg-white', 'dark:bg-slate-700', 'text-slate-900', 'dark:text-white', 'shadow-sm'];
+        const inactiveCls = ['text-slate-500', 'dark:text-slate-400'];
+        if (state.viewMode === 'card') {
+          cardBtn.classList.add(...activeCls);
+          cardBtn.classList.remove(...inactiveCls);
+          tableBtn.classList.remove(...activeCls);
+          tableBtn.classList.add(...inactiveCls);
+        } else {
+          tableBtn.classList.add(...activeCls);
+          tableBtn.classList.remove(...inactiveCls);
+          cardBtn.classList.remove(...activeCls);
+          cardBtn.classList.add(...inactiveCls);
+        }
+      }
+
+      cardBtn.addEventListener('click', () => {
+        state.viewMode = 'card';
+        updateViewModeButtons();
+        renderCompanySections();
+      });
+
+      tableBtn.addEventListener('click', () => {
+        state.viewMode = 'table';
+        updateViewModeButtons();
+        renderCompanySections();
+      });
+
+      // 다크/라이트 모드 토글
+      document.getElementById('themeToggleBtn').addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        drawSectorDonutChart();
+        drawTypeBarChart();
+      });
+
+      // 전체 브리핑 텍스트 복사
+      document.getElementById('copyNewsletterBtn').addEventListener('click', () => {
+        copyTextToClipboard(
+          generateFullNewsletterText(),
+          '뉴스레터 전체 브리핑 텍스트가 복사되었습니다.'
+        );
+      });
+
+      // 인쇄 / PDF
+      document.getElementById('printBtn').addEventListener('click', () => {
+        window.print();
+      });
+
+      // 전략회의 안건 드로어 열기/닫기
+      const bmModal = document.getElementById('bookmarkModal');
+      document.getElementById('bookmarkDrawerBtn').addEventListener('click', () => {
+        bmModal.classList.remove('hidden');
+      });
+      document.getElementById('closeBookmarkModalBtn').addEventListener('click', () => {
+        bmModal.classList.add('hidden');
+      });
+      bmModal.addEventListener('click', (e) => {
+        if (e.target === bmModal) bmModal.classList.add('hidden');
+      });
+
+      // 선택 안건 복사
+      document.getElementById('copyBookmarksBtn').addEventListener('click', () => {
+        const items = COMPANIES_DATA.filter((c) => state.bookmarks.has(c.id));
+        if (items.length === 0) {
+          showToast('선택된 안건이 없습니다.', '!');
+          return;
+        }
+        const text = [
+          `[전략회의 관심 안건] 국내 건설사 신사업 (${REPORT_META.shortPeriod})`,
+          '',
+          ...items.map(
+            (c, i) =>
+              `${i + 1}. ${c.name} [${c.field}]\n` +
+              `   - 핵심: ${c.content}\n` +
+              `   - 시사점: ${c.implication}\n` +
+              `   - 출처: ${c.sourceUrl}`
+          ),
+        ].join('\n');
+        copyTextToClipboard(text, `전략회의 안건 ${items.length}건이 복사되었습니다.`);
+      });
+
+      // 선택 안건 전체 비우기
+      document.getElementById('clearBookmarksBtn').addEventListener('click', () => {
+        state.bookmarks.clear();
+        renderCompanySections();
+        renderBookmarks();
+        showToast('전략회의 관심 안건을 모두 비웠습니다.');
+      });
+
+      // 창 크기 변경 시 Canvas 차트 재렌더링 (디바운스 적용)
+      let resizeTimer = null;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          drawSectorDonutChart();
+          drawTypeBarChart();
+        }, 120);
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', initDashboard);
+  </script>
+</body>
+</html>
